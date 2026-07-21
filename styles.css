@@ -148,7 +148,7 @@ nav ul li a:hover {
 
 /*  Tugas 3.3 — CSS Intro Section */
 .intro-section {
-    background: url(images/1-bg.png) no-repeat center;
+    background: url(1-bg.png) no-repeat center;
     background-size: cover; 
     height: 80vh;          
 }

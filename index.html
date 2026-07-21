@@ -1,0 +1,309 @@
+<!-- Tugas 1.2 - Tulis Kerangka HTML5 Dasar -->
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+        <!-- Tugas 1.3 - 1.3	Buat nama restoran yang berbeda tiap mahasiswa, tuliskan di title -->
+    <title>Sakura Garden | Restoran</title>
+</head>
+<body>
+     <!-- Tugas 2.1 — HTML Header -->
+    <header>
+    <div class="container">
+        <div class="header">
+            <img src="logo.jpg" alt="logo">
+            <nav>
+                <ul>
+                    <li><a href="#" class="current">Beranda</a></li>
+                    <li><a href="#">Menu</a></li>
+                    <li><a href="#">Pesan</a></li>
+                    <li><a href="#">Tentang Kami</a></li>
+                </ul>
+            </nav>
+
+            <!-- Drak mode -->
+            <label class="theme-switch">
+                <input type="checkbox" id="dark-mode-toggle">
+                <span class="slider">
+                    <span class="icon sun">☀️</span>
+                    <span class="icon moon">🌙</span>
+                </span>
+            </label>
+
+        </div>
+    </div>
+    </header>
+
+    <main>
+        <!-- Tugas 3.1 — HTML Intro Section -->
+         <!-- Animasi Hero Section -->
+        <section class="intro-section">
+            <div class="container">
+                <div class="intro">
+                    <!-- Tugas 3.2 — Ganti teks sambutan dengan slogan restoran masing-masing -->
+                    <p class="intro-text">Cita Rasa Autentik Jepang</p> 
+                    <h1 class="p-head">
+                        Selamat datang di
+                        <span>Sakura Garden Restoran</span> 
+                    </h1>
+                    <p class="white-text">
+                        Menyajikan kehangatan tradisi kuliner Jepang terbaik untuk Anda.
+                    </p>
+                    <a href="#" class="btn">Reservasi Meja</a>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Tugas 4.1 — HTML & CSS About Section -->
+        <section class="about-section">
+            <div class="container">
+                <div class="about">
+                    <img src="2-Ramen Tonkotsu.jpg" alt="Ramen Tonkotsu">
+                    <p class="sub-title">Sejarah singkat kami</p>
+                    <h2 class="s-head">Menyajikan hidangan sejak 2010!!!</h2>
+                    <p class="desc-text">Kesuksesan kami berasal dari perjalanan panjang kami.</p>
+                    <p>
+                       Berawal dari sebuah kedai kecil di sudut kota, Sakura Garden Restoran kini hadir di pusat kota Jakarta untuk membawa cita rasa autentik negeri sakura langsung ke meja Anda. Kami sangat bangga menyajikan menu unggulan kami, seperti Sushi Roll segar yang diracik oleh koki berpengalaman serta Ramen hangat dengan kuah kaldu yang kaya rasa dan dimasak selama berjam-jam. Dengan suasana interior yang nyaman dan dikelilingi ornamen khas Jepang, kami berkomitmen untuk selalu memberikan pengalaman bersantap yang tidak terlupakan bagi Anda dan keluarga tercinta.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tugas 5.1 — HTML Menu Section -->
+        <section class="menu-section">
+            <div class="container">
+                <div class="menu-heading">
+                    <p>Selamat menikmati</p>
+                    <h2 class="s-head">Lihat Menu Kami</h2>
+                </div>
+
+                <div class="menu-items">
+                    <div class="menu-item menu-premium">
+                        <span class="premium-badge">Best Seller</span>
+                        <img src="2-Ramen Tonkotsu.jpg" alt="Tonkotsu Ramen">
+                        <div class="menu-item-text">
+                            <h3 class="t-head">Tonkotsu Ramen</h3>
+                            <p>Ramen gurih dengan kaldu kaya rasa, mi lembut, telur setengah matang, dan irisan daging pilihan.</p>
+                             <!-- Tugas 5.4 — Satu dari menu yang ditambahkan merupakan menu termahal, buatlah CSSnya sendiri yang menarik! -->
+                            <span class="price-tag">Rp 85.000</span>
+                        </div>
+                    </div>
+
+                     <!-- Tugas 5.2 — Tambahkan hingga 6 menu makanan yang terdiri dari nama menu, deskripsi, foto -->
+                    <div class="menu-item">
+                        <img src="premium-sushi.jpg" alt="Premium Sushi Roll">
+                        <div class="menu-item-text">
+                            <h3 class="t-head">Premium Sushi Roll</h3>
+                            <p>Kombinasi nasi Jepang pulen, salmon segar, alpukat, dan nori berkualitas tinggi.</p>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <img src="ebi-tempura.jpg" alt="Ebi Tempura">
+                        <div class="menu-item-text">
+                            <h3 class="t-head">Ebi Tempura</h3>
+                            <p>Udang segar berukuran besar yang digoreng garing dengan balutan tepung khas Jepang yang renyah.</p>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <img src="chicken-katsu.jpg" alt="Chicken Katsu Curry">
+                        <div class="menu-item-text">
+                            <h3 class="t-head">Chicken Katsu Curry</h3>
+                            <p>Fillet ayam goreng renyah disajikan dengan siraman saus kari Jepang yang kental, gurih, dan hangat.</p>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <img src="beef-yakiniku.jpg" alt="Beef Yakiniku">
+                        <div class="menu-item-text">
+                            <h3 class="t-head">Beef Yakiniku</h3>
+                            <p>Irisan daging sapi tipis berkualitas premium yang ditumis dengan saus yakiniku manis gurih khas Sakura Garden.</p>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <img src="matcha-icecream.png" alt="Matcha Ice Cream">
+                        <div class="menu-item-text">
+                            <h3 class="t-head">Matcha Ice Cream</h3>
+                            <p>Es krim teh hijau autentik Jepang yang lembut dengan perpaduan rasa manis dan sedikit rasa pahit yang pas.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!--Tugas 6.1 —  HTML Testimoni Section -->
+        <!-- Testiomoni Slider -->
+        <section class="testimonial-section">
+            <div class="container center-testimonial">
+                <div class="testimonial-slider-container">
+                    <div class="testimonial-wrapper">
+                        <div class="testimonial active">
+                            <p class="testi-sub">Testimonial</p>
+                            <h2 class="s-head">Ulasan Pelanggan</h2>
+                            <img src="andre.jpg" alt="Pelanggan Andre">
+                            <h4 class="q-head">Andre</h4>
+                            <p>"Saya sangat menyukai pelayanan di Sakura Garden. Suasananya sangat menenangkan dan cita rasa ramennya benar-benar autentik Jepang!"</p>
+                        </div>
+
+                        <div class="testimonial">
+                            <p class="testi-sub">Testimonial</p>
+                            <h2 class="s-head">Ulasan Pelanggan</h2>
+                            <img src="Messi.jpg" alt="Pelanggan Messi">
+                            <h4 class="q-head">Messi</h4>
+                            <p>"Sushi Roll di sini sangat segar dan ukurannya pas. Tempat yang sangat cocok untuk makan malam romantis bersama keluarga."</p>
+                        </div>
+
+                        <div class="testimonial">
+                            <p class="testi-sub">Testimonial</p>
+                            <h2 class="s-head">Ulasan Pelanggan</h2>
+                            <img src="CR7.jpg" alt="Pelanggan Ronaldo">
+                            <h4 class="q-head">Ronaldo</h4>
+                            <p>"Beef Yakiniku-nya empuk luar biasa dan bumbunya meresap sampai ke dalam. Desain interior bambunya membuat berasa di Kyoto!"</p>
+                        </div>
+                    </div>
+                    <button class="slider-btn prev-btn" type="button">&#10094;</button>
+                    <button class="slider-btn next-btn" type="button">&#10095;</button>
+                </div>
+            </div>
+        </section>
+
+         <!-- Tugas 7.1 — HTML Order Section -->
+        <section class="order-section">
+            <div class="container">
+                <div class="menu-heading">
+                    <p>Lapar?</p>
+                    <h2 class="s-head">Pesan Sekarang</h2>
+                </div>
+                <div class="order">
+                    
+                    <div class="order-box">
+                        <div class="order-item">
+                            <img src="./ramen-tonkotsu.jpg" alt="Tonkotsu Ramen">
+                            <div class="order-text">
+                                <h4 class="q-head">Tonkotsu Ramen</h4>
+                                <p>Ramen kuah kaldu kental gurih dengan limpahan topping lengkap.</p>
+                            </div>
+                        </div>
+                        <div class="order-price">
+                            <p>Rp. 85.000</p>
+                            <a href="https://wa.me/6281234567890?text=Halo%20Sakura%20Garden,%20saya%20ingin%20memesan%20Tonkotsu%20Ramen" target="_blank" class="btn btn-solid">Pesan via WhatsApp</a>
+                        </div>
+                    </div>
+
+                    <div class="order-box">
+                        <div class="order-item">
+                            <img src="premium-sushi.jpg" alt="Premium Sushi Roll">
+                            <div class="order-text">
+                                <h4 class="q-head">Premium Sushi Roll</h4>
+                                <p>Kombinasi nasi Jepang pulen, salmon segar, alpukat, dan nori.</p>
+                            </div>
+                        </div>
+                        <div class="order-price">
+                            <p>Rp. 65.000</p>
+                            <a href="https://wa.me/6281234567890?text=Halo%20Sakura%20Garden,%20saya%20ingin%20memesan%20Premium%20Sushi%20Roll" target="_blank" class="btn btn-solid">Pesan via WhatsApp</a>
+                        </div>
+                    </div>
+
+                    <div class="order-box">
+                        <div class="order-item">
+                            <img src="ebi-tempura.jpg" alt="Ebi Tempura">
+                            <div class="order-text">
+                                <h4 class="q-head">Ebi Tempura</h4>
+                                <p>Udang segar berukuran besar yang digoreng garing renyah.</p>
+                            </div>
+                        </div>
+                        <div class="order-price">
+                            <p>Rp. 55.000</p>
+                            <a href="https://wa.me/6281234567890?text=Halo%20Sakura%20Garden,%20saya%20ingin%20memesan%20Ebi%20Tempura" target="_blank" class="btn btn-solid">Pesan via WhatsApp</a>
+                        </div>
+                    </div>
+
+                    <div class="order-box">
+                        <div class="order-item">
+                            <img src="beef-yakiniku.jpg" alt="Beef Yakiniku">
+                            <div class="order-text">
+                                <h4 class="q-head">Beef Yakiniku</h4>
+                                <p>Irisan daging sapi premium ditumis dengan saus yakiniku manis gurih.</p>
+                            </div>
+                        </div>
+                        <div class="order-price">
+                            <p>Rp. 80.000</p>
+                            <a href="https://wa.me/6281234567890?text=Halo%20Sakura%20Garden,%20saya%20ingin%20memesan%20Beef%20Yakiniku" target="_blank" class="btn btn-solid">Pesan via WhatsApp</a>
+                        </div>
+                    </div>
+
+                    <div class="order-box">
+                        <div class="order-item">
+                            <img src="chicken-katsu.jpg" alt="Chicken Katsu Curry">
+                            <div class="order-text">
+                                <h4 class="q-head">Chicken Katsu Curry</h4>
+                                <p>Fillet ayam goreng renyah disajikan dengan siraman saus kari Jepang.</p>
+                            </div>
+                        </div>
+                        <div class="order-price">
+                            <p>Rp. 60.000</p>
+                            <a href="https://wa.me/6281234567890?text=Halo%20Sakura%20Garden,%20saya%20ingin%20memesan%20Chicken%20Katsu%20Curry" target="_blank" class="btn btn-solid">Pesan via WhatsApp</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Tugas 8.1	HTML & CSS Footer -->
+    <footer>
+        <div class="container footer">
+            <nav class="footer-nav">
+                <ul>
+                    <li><a href="#" class="current">Beranda</a></li>
+                    <li><a href="#">Menu</a></li>
+                    <li><a href="#">Pesan</a></li>
+                </ul>
+            </nav>
+
+            <div class="footer-copyright">
+                <p>&copy; <span id="year"></span> Sakura Garden Restoran. Hak Cipta Dilindungi.</p>
+            </div>
+            
+             <!-- Tugas 8.2	Tambahkan Social Media (IG, FB, Tiktok dll) pada footer, atur agar menarik. Tampilkan tahun secara otomatis menggunakan Javascript -->
+            <nav class="footer-sosmed">
+                <ul>
+                    <li><a href="https://instagram.com" target="_blank">Instagram</a></li>
+                    <li><a href="https://facebook.com" target="_blank">Facebook</a></li>
+                    <li><a href="https://tiktok.com" target="_blank">TikTok</a></li>
+                </ul>
+            </nav>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+
+        const toggleBtn = document.getElementById('dark-mode-toggle');
+        toggleBtn.addEventListener('click', () => {
+            document.body.classList.toggle('dark-theme');
+        });
+
+        // Testimoni Section
+        const slides = document.querySelectorAll('.testimonial');
+        const nextBtn = document.querySelector('.next-btn');
+        const prevBtn = document.querySelector('.prev-btn');
+        let currentSlide = 0;
+
+        function showSlide(index) {
+            slides[currentSlide].classList.remove('active');
+            currentSlide = (index + slides.length) % slides.length;
+            slides[currentSlide].classList.add('active');
+        }
+
+        nextBtn.addEventListener('click', () => showSlide(currentSlide + 1));
+        prevBtn.addEventListener('click', () => showSlide(currentSlide - 1));
+    </script>
+</body>
+</html>
